@@ -29,7 +29,7 @@ Activate the extension via the TYPO3 Extension Manager or CLI:
 
 ## Configuration
 
-> 🚀 **Need an API key?** The Young-dogs AI translation service is available at **[young-dogs.com](https://www.young-dogs.com)**. Sign up to get your personal API endpoint URL and API key — no complex setup, just plug them in below and start translating.
+> 🚀 **Need an API key?** The Young-dogs AI translation service is available at **[young-dogs.com](https://www.young-dogs.com/typo3-ai-translator-signup/)**. Sign up to get your personal API endpoint URL and API key — no complex setup, just plug them in below and start translating.
 
 Go to **Admin Tools → Settings → Extension Configuration → `youngdogs_translate`**.
 
