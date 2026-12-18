@@ -19,6 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - Trailing dot removed from `version` field in `composer.json`
+- Undefined `$translatedUid` warning during backend Layout translation by assigning and reusing the UID returned from `DataHandler::localize()`
 
 ---
 

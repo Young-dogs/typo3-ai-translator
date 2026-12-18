@@ -72,7 +72,10 @@ final class TranslateHook
         $backup = $reflection->getValue($dataHandler);
         $reflection->setValue($dataHandler, true);
 
-        $dataHandler->localize($table, (int)$id, $value);
+        $translatedUid = $dataHandler->localize($table, (int)$id, $value);
+        if ($translatedUid === false) {
+            $translatedUid = $dataHandler->copyMappingArray_merged[$table][(int)$id] ?? false;
+        }
 
         $reflection->setValue($dataHandler, $backup);
 
