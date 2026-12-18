@@ -6,6 +6,7 @@ namespace YoungDogs\Translate\Service;
 
 use TYPO3\CMS\Core\Http\RequestFactory;
 use YoungDogs\Translate\Service\ExtensionSettings;
+use TYPO3\CMS\Core\Utility\GeneralUtility;
 
 /**
  * Sends translation requests to the Young Dogs AI translation service.
@@ -115,6 +116,7 @@ final class TranslationApiClient
                     'Content-Type' => 'application/json',
                     'Accept' => 'application/json',
                     'X-API-Key' => $this->settings->getApiKey(),
+                    'Url' => $this->getCurrentDomain(),
                 ],
                 'body' => $payload,
                 'timeout' => 30,
@@ -126,5 +128,10 @@ final class TranslationApiClient
         }
 
         return (array)json_decode((string)$response->getBody(), true, 512, JSON_THROW_ON_ERROR);
+    }
+
+    private function getCurrentDomain(): string
+    {
+        return rtrim((string)GeneralUtility::getIndpEnv('TYPO3_REQUEST_HOST'), '/');
     }
 }

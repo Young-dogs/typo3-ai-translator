@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - API contract documentation moved to `Documentation/ApiContract.md`
 - This changelog
+- `Url` header with the current TYPO3 domain is now sent with every request to the AI API
 
 ### Changed
 - README now links to `Documentation/ApiContract.md` instead of inlining the API spec
